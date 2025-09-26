@@ -1,0 +1,14 @@
+C:\Users\m10da\Desktop\Internship\c#\task 2\Task2SHA3\Task2SHA3\bin\Debug\net8.0\Task2SHA3.exe
+C:\Users\m10da\Desktop\Internship\c#\task 2\Task2SHA3\Task2SHA3\bin\Debug\net8.0\Task2SHA3.deps.json
+C:\Users\m10da\Desktop\Internship\c#\task 2\Task2SHA3\Task2SHA3\bin\Debug\net8.0\Task2SHA3.runtimeconfig.json
+C:\Users\m10da\Desktop\Internship\c#\task 2\Task2SHA3\Task2SHA3\bin\Debug\net8.0\Task2SHA3.dll
+C:\Users\m10da\Desktop\Internship\c#\task 2\Task2SHA3\Task2SHA3\bin\Debug\net8.0\Task2SHA3.pdb
+C:\Users\m10da\Desktop\Internship\c#\task 2\Task2SHA3\Task2SHA3\obj\Debug\net8.0\Task2SHA3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\m10da\Desktop\Internship\c#\task 2\Task2SHA3\Task2SHA3\obj\Debug\net8.0\Task2SHA3.AssemblyInfoInputs.cache
+C:\Users\m10da\Desktop\Internship\c#\task 2\Task2SHA3\Task2SHA3\obj\Debug\net8.0\Task2SHA3.AssemblyInfo.cs
+C:\Users\m10da\Desktop\Internship\c#\task 2\Task2SHA3\Task2SHA3\obj\Debug\net8.0\Task2SHA3.csproj.CoreCompileInputs.cache
+C:\Users\m10da\Desktop\Internship\c#\task 2\Task2SHA3\Task2SHA3\obj\Debug\net8.0\Task2SHA3.dll
+C:\Users\m10da\Desktop\Internship\c#\task 2\Task2SHA3\Task2SHA3\obj\Debug\net8.0\refint\Task2SHA3.dll
+C:\Users\m10da\Desktop\Internship\c#\task 2\Task2SHA3\Task2SHA3\obj\Debug\net8.0\Task2SHA3.pdb
+C:\Users\m10da\Desktop\Internship\c#\task 2\Task2SHA3\Task2SHA3\obj\Debug\net8.0\Task2SHA3.genruntimeconfig.cache
+C:\Users\m10da\Desktop\Internship\c#\task 2\Task2SHA3\Task2SHA3\obj\Debug\net8.0\ref\Task2SHA3.dll
